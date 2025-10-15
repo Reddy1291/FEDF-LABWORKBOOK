@@ -14,3 +14,4 @@ document.getElementById('bookList').addEventListener('click', (e) => {
         displayCart();
     }
 });
+
